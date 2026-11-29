@@ -1,28 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T01:12:19.023348Z",
+  "generated_at": "2026-11-29T01:22:20.284396Z",
   "location": {
     "name": "青梅・浄水場現場",
     "latitude": 35.780514,
     "longitude": 139.320413
   },
   "weather": {
-    "observed_at": "2026-11-29T10:00",
-    "temperature": 10.9,
+    "observed_at": "2026-11-29T10:15",
+    "temperature": 11.1,
     "precipitation": 0.0,
     "code": 0,
-    "wind_speed": 3.26,
+    "wind_speed": 3.32,
     "rain_probability": 7,
     "min_temperature": 3.7,
     "sunset": "2026-11-29T16:29"
   },
   "alerts": [
-    {
-      "key": "thunder",
-      "title": "雷注意報",
-      "immediate": false,
-      "source": "jma"
-    },
     {
       "key": "lowTemperature",
       "title": "低温・凍結に注意",
@@ -31,14 +25,14 @@
     }
   ],
   "judgement": {
-    "level": "danger",
-    "label": "危険"
+    "level": "caution",
+    "label": "注意情報あり"
   },
   "official_warnings": {
     "heavyRain": false,
     "storm": false,
     "strongWind": false,
-    "thunder": true,
+    "thunder": false,
     "thunderForecast": false,
     "dry": false
   },
@@ -46,15 +40,11 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20261129011104",
-    "report_datetime": "2026-11-29T10:10:00+09:00",
-    "active_names": [
-      "雷注意報"
-    ],
-    "active_keys": [
-      "thunder"
-    ],
-    "source_file": "20261129011104_0_VPWS50_010000.xml",
+    "feed_timestamp": "20261129012105",
+    "report_datetime": "2026-11-29T10:20:00+09:00",
+    "active_names": [],
+    "active_keys": [],
+    "source_file": "20261129012105_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1320500"
     ],
