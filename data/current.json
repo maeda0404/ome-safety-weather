@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T12:52:20.641575Z",
+  "generated_at": "2026-12-08T13:02:24.960391Z",
   "location": {
     "name": "青梅・浄水場現場",
     "latitude": 35.780514,
     "longitude": 139.320413
   },
   "weather": {
-    "observed_at": "2026-12-08T21:45",
-    "temperature": 11.7,
+    "observed_at": "2026-12-08T22:00",
+    "temperature": 11.6,
     "precipitation": 0.08,
     "code": 51,
-    "wind_speed": 1.4,
-    "rain_probability": 94,
+    "wind_speed": 1.5,
+    "rain_probability": 93,
     "min_temperature": 10.3,
     "sunset": "2026-12-08T16:28"
   },
