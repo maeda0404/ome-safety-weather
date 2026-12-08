@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:02:20.240977Z",
+  "generated_at": "2026-12-08T20:12:22.259865Z",
   "location": {
     "name": "青梅・浄水場現場",
     "latitude": 35.780514,
@@ -40,11 +40,11 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20261208195054",
-    "report_datetime": "2026-12-09T04:50:00+09:00",
+    "feed_timestamp": "20261208201052",
+    "report_datetime": "2026-12-09T05:10:00+09:00",
     "active_names": [],
     "active_keys": [],
-    "source_file": "20261208195054_0_VPWS50_010000.xml",
+    "source_file": "20261208201052_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1320500"
     ],
