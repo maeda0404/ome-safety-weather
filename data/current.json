@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T22:02:51.932595Z",
+  "generated_at": "2026-12-16T22:12:38.678494Z",
   "location": {
     "name": "青梅・浄水場現場",
     "latitude": 35.780514,
@@ -37,9 +37,22 @@
     "dry": false
   },
   "warning_source": "jma-vpws50",
-  "warning_fetch_error": "RuntimeError: HTTP取得に3回失敗しました: https://www.data.jma.go.jp/developer/xml/feed/regular.xml / HTTPError: HTTP Error 404: Not Found",
-  "warning_debug": null,
-  "thunder_forecast_error": "RuntimeError: HTTP取得に3回失敗しました: https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json / HTTPError: HTTP Error 404: Not Found",
+  "warning_fetch_error": null,
+  "warning_debug": {
+    "type": "VPWS50",
+    "feed_timestamp": "20261216221057",
+    "report_datetime": "2026-12-17T07:10:00+09:00",
+    "active_names": [],
+    "active_keys": [],
+    "source_file": "20261216221057_0_VPWS50_010000.xml",
+    "target_area_codes": [
+      "1320500"
+    ],
+    "target_area_names": [
+      "青梅市"
+    ]
+  },
+  "thunder_forecast_error": null,
   "notes": [
     "小作駅近くの市街地にある浄水場現場のため、土砂災害判定は対象外",
     "内陸現場のため、波浪・高潮判定は対象外",
