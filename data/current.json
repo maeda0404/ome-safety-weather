@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T21:52:21.297633Z",
+  "generated_at": "2026-12-16T22:02:51.932595Z",
   "location": {
     "name": "青梅・浄水場現場",
     "latitude": 35.780514,
     "longitude": 139.320413
   },
   "weather": {
-    "observed_at": "2026-12-17T06:45",
-    "temperature": 4.9,
+    "observed_at": "2026-12-17T07:00",
+    "temperature": 5.0,
     "precipitation": 0.0,
-    "code": 2,
-    "wind_speed": 0.86,
-    "rain_probability": 24,
+    "code": 3,
+    "wind_speed": 0.81,
+    "rain_probability": 48,
     "min_temperature": 4.8,
     "sunset": "2026-12-17T16:30"
   },
@@ -37,22 +37,9 @@
     "dry": false
   },
   "warning_source": "jma-vpws50",
-  "warning_fetch_error": null,
-  "warning_debug": {
-    "type": "VPWS50",
-    "feed_timestamp": "20261216215052",
-    "report_datetime": "2026-12-17T06:50:00+09:00",
-    "active_names": [],
-    "active_keys": [],
-    "source_file": "20261216215052_0_VPWS50_010000.xml",
-    "target_area_codes": [
-      "1320500"
-    ],
-    "target_area_names": [
-      "青梅市"
-    ]
-  },
-  "thunder_forecast_error": null,
+  "warning_fetch_error": "RuntimeError: HTTP取得に3回失敗しました: https://www.data.jma.go.jp/developer/xml/feed/regular.xml / HTTPError: HTTP Error 404: Not Found",
+  "warning_debug": null,
+  "thunder_forecast_error": "RuntimeError: HTTP取得に3回失敗しました: https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json / HTTPError: HTTP Error 404: Not Found",
   "notes": [
     "小作駅近くの市街地にある浄水場現場のため、土砂災害判定は対象外",
     "内陸現場のため、波浪・高潮判定は対象外",
