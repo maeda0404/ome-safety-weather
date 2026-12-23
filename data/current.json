@@ -1,17 +1,17 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T00:22:25.101386Z",
+  "generated_at": "2026-12-23T00:32:25.912589Z",
   "location": {
     "name": "青梅・浄水場現場",
     "latitude": 35.780514,
     "longitude": 139.320413
   },
   "weather": {
-    "observed_at": "2026-12-23T09:15",
-    "temperature": 6.6,
+    "observed_at": "2026-12-23T09:30",
+    "temperature": 7.4,
     "precipitation": 0.0,
     "code": 0,
-    "wind_speed": 0.3,
+    "wind_speed": 0.32,
     "rain_probability": 0,
     "min_temperature": 2.1,
     "sunset": "2026-12-23T16:33"
@@ -40,11 +40,11 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20261223002100",
-    "report_datetime": "2026-12-23T09:20:00+09:00",
+    "feed_timestamp": "20261223003051",
+    "report_datetime": "2026-12-23T09:30:00+09:00",
     "active_names": [],
     "active_keys": [],
-    "source_file": "20261223002100_0_VPWS50_010000.xml",
+    "source_file": "20261223003051_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1320500"
     ],
