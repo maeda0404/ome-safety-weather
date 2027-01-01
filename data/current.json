@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T06:02:21.112929Z",
+  "generated_at": "2027-01-01T06:12:22.166339Z",
   "location": {
     "name": "青梅・浄水場現場",
     "latitude": 35.780514,
@@ -52,8 +52,8 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20270101055107",
-    "report_datetime": "2027-01-01T14:50:00+09:00",
+    "feed_timestamp": "20270101061104",
+    "report_datetime": "2027-01-01T15:10:00+09:00",
     "active_names": [
       "雷注意報",
       "強風注意報"
@@ -62,7 +62,7 @@
       "strongWind",
       "thunder"
     ],
-    "source_file": "20270101055107_0_VPWS50_010000.xml",
+    "source_file": "20270101061104_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1320500"
     ],
