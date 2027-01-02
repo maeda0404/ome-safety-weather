@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-02T08:32:23.920458Z",
+  "generated_at": "2027-01-02T08:42:24.476458Z",
   "location": {
     "name": "青梅・浄水場現場",
     "latitude": 35.780514,
@@ -46,15 +46,15 @@
   "warning_fetch_error": null,
   "warning_debug": {
     "type": "VPWS50",
-    "feed_timestamp": "20270102083107",
-    "report_datetime": "2027-01-02T17:30:00+09:00",
+    "feed_timestamp": "20270102084102",
+    "report_datetime": "2027-01-02T17:40:00+09:00",
     "active_names": [
       "乾燥注意報"
     ],
     "active_keys": [
       "dry"
     ],
-    "source_file": "20270102083107_0_VPWS50_010000.xml",
+    "source_file": "20270102084102_0_VPWS50_010000.xml",
     "target_area_codes": [
       "1320500"
     ],
